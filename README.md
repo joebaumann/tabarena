@@ -1,3 +1,5 @@
+> **Harbor parity branch.** This fork pins TabArena at `bfa8c50` and adds [`harbor_parity/`](harbor_parity/README.md), the original-side runner for parity experiments of the [Harbor TabArena adapter](https://github.com/harbor-index/adapters/pull/9). Everything else is unchanged upstream TabArena.
+
 
 <div align="center">
 
