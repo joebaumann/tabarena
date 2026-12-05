@@ -1,0 +1,797 @@
+{
+  "metric": "mean improvability (%) over parity datasets, lower is better",
+  "n_tasks": 12,
+  "runs": {
+    "original": {
+      "run_dirs": [
+        "original_parity/run1",
+        "original_parity/run2",
+        "original_parity/run3",
+        "original_parity/run4",
+        "original_parity/run5",
+        "original_parity/run6",
+        "original_parity/run7",
+        "original_parity/run8",
+        "original_parity/run9"
+      ],
+      "values": [
+        3.923149401273113,
+        2.9792477517669074,
+        4.600129555367416,
+        3.8867328023663625,
+        5.562639633625024,
+        4.378332321776172,
+        1.9683571739729457,
+        3.7554823697797026,
+        2.5141335278886245
+      ],
+      "mean_sem": "3.7298 ± 0.3679",
+      "failures_imputed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "missing_trials": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "mean_native_error_by_type": [
+        {
+          "binary": 0.15641616544343753,
+          "multiclass": 0.16800355971101708,
+          "regression": 177.6314771256285
+        },
+        {
+          "binary": 0.15916466268340304,
+          "multiclass": 0.15964338354347477,
+          "regression": 178.79183473130615
+        },
+        {
+          "binary": 0.15523933059750034,
+          "multiclass": 0.19300960161664282,
+          "regression": 181.38122233898628
+        },
+        {
+          "binary": 0.15978115283828118,
+          "multiclass": 0.15674343775608948,
+          "regression": 181.8675662629425
+        },
+        {
+          "binary": 0.15817054288996313,
+          "multiclass": 0.19334072803636929,
+          "regression": 181.933136285251
+        },
+        {
+          "binary": 0.15586349609074096,
+          "multiclass": 0.17046961579879716,
+          "regression": 179.69522921332853
+        },
+        {
+          "binary": 0.15368603932311145,
+          "multiclass": 0.15870339915945783,
+          "regression": 176.17613922158463
+        },
+        {
+          "binary": 0.15993483049621143,
+          "multiclass": 0.16214227578103999,
+          "regression": 184.81354483492706
+        },
+        {
+          "binary": 0.15633563404877243,
+          "multiclass": 0.1590001013545423,
+          "regression": 176.73520040118174
+        }
+      ]
+    },
+    "harbor": {
+      "run_dirs": [
+        "harbor_parity/run1",
+        "harbor_parity/run2",
+        "harbor_parity/run3",
+        "harbor_parity/run4",
+        "harbor_parity/run5",
+        "harbor_parity/run6",
+        "harbor_parity/run7",
+        "harbor_parity/run8",
+        "harbor_parity/run9"
+      ],
+      "values": [
+        2.4982802811898135,
+        4.054266601681893,
+        2.580690411885683,
+        3.6436082354295025,
+        5.355614616317216,
+        2.0876990430703772,
+        3.694644426883198,
+        5.339760276044697,
+        3.5031625332652045
+      ],
+      "mean_sem": "3.6397 ± 0.3884",
+      "failures_imputed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "missing_trials": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "mean_native_error_by_type": [
+        {
+          "binary": 0.1552109377080079,
+          "multiclass": 0.16380016859200666,
+          "regression": 176.21042936158443
+        },
+        {
+          "binary": 0.1582327666774688,
+          "multiclass": 0.16834718133537221,
+          "regression": 178.72665438113268
+        },
+        {
+          "binary": 0.1573679616563461,
+          "multiclass": 0.16070328581319507,
+          "regression": 176.05138142630514
+        },
+        {
+          "binary": 0.15753453509334425,
+          "multiclass": 0.16304687281841476,
+          "regression": 181.60209477253508
+        },
+        {
+          "binary": 0.15950549421225813,
+          "multiclass": 0.17486631643653958,
+          "regression": 184.25002042921457
+        },
+        {
+          "binary": 0.15014845519688153,
+          "multiclass": 0.16179303253226351,
+          "regression": 177.2066358444048
+        },
+        {
+          "binary": 0.15164287088396275,
+          "multiclass": 0.1938381315939028,
+          "regression": 178.7915530586453
+        },
+        {
+          "binary": 0.15770988328997898,
+          "multiclass": 0.19440364250997363,
+          "regression": 178.8307105135355
+        },
+        {
+          "binary": 0.16319157521971778,
+          "multiclass": 0.15877684785328264,
+          "regression": 178.39274383770012
+        }
+      ]
+    }
+  },
+  "ranges_overlap": true,
+  "per_task": {
+    "Amazon_employee_access": {
+      "task_id": 363613,
+      "problem_type": "binary",
+      "metric": "roc_auc",
+      "best_default_error": 0.12784067496608187,
+      "original_errors": [
+        0.13934229122411246,
+        0.13995592191284267,
+        0.13528665516999605,
+        0.14026296788763437,
+        0.1399543843766644,
+        0.1329956493876301,
+        0.13995423062304657,
+        0.14026296788763437,
+        0.1399543843766644
+      ],
+      "harbor_errors": [
+        0.13677452892966557,
+        0.14026296788763437,
+        0.1330081034306737,
+        0.15307418058546918,
+        0.15307418058546918,
+        0.11998163566788733,
+        0.13317315793940632,
+        0.13528665516999605,
+        0.1525706374871001
+      ],
+      "original_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "harbor_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "Bank_Customer_Churn": {
+      "task_id": 363619,
+      "problem_type": "binary",
+      "metric": "roc_auc",
+      "best_default_error": 0.12334412243550807,
+      "original_errors": [
+        0.13240308529492517,
+        0.12930614146759534,
+        0.1291563698692827,
+        0.12781979703174873,
+        0.12977764464746822,
+        0.13135080113937359,
+        0.12724872347447913,
+        0.12930614146759534,
+        0.12977764464746822
+      ],
+      "harbor_errors": [
+        0.12977764464746822,
+        0.12747005261420785,
+        0.1290182471730612,
+        0.12930614146759534,
+        0.12868458933459803,
+        0.12930614146759534,
+        0.12930614146759534,
+        0.1287275793304099,
+        0.12890009402328118
+      ],
+      "original_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "harbor_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "credit-g": {
+      "task_id": 363626,
+      "problem_type": "binary",
+      "metric": "roc_auc",
+      "best_default_error": 0.20726495726495708,
+      "original_errors": [
+        0.21730769230769242,
+        0.23264957264957253,
+        0.21730769230769242,
+        0.2367521367521368,
+        0.21769230769230763,
+        0.21730769230769242,
+        0.21730769230769242,
+        0.23987179487179477,
+        0.21769230769230763
+      ],
+      "harbor_errors": [
+        0.2189316239316239,
+        0.2185042735042736,
+        0.22551282051282062,
+        0.20918803418803433,
+        0.21961538461538455,
+        0.20918803418803433,
+        0.21730769230769242,
+        0.23277777777777775,
+        0.23277777777777775
+      ],
+      "original_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "harbor_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "Is-this-a-good-customer": {
+      "task_id": 363682,
+      "problem_type": "binary",
+      "metric": "roc_auc",
+      "best_default_error": 0.26897660296481507,
+      "original_errors": [
+        0.27713282133714356,
+        0.2790974578793831,
+        0.2798714056081443,
+        0.2781449068286004,
+        0.28802762398047266,
+        0.2817765077097101,
+        0.26885753408346713,
+        0.2756742275406323,
+        0.2792760612014049
+      ],
+      "harbor_errors": [
+        0.27632910638804553,
+        0.2890397094719295,
+        0.28442579031969983,
+        0.2808537238792641,
+        0.28025837947252485,
+        0.2764184080490564,
+        0.26433291659224856,
+        0.27713282133714356,
+        0.2870453057093528
+      ],
+      "original_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "harbor_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "NATICUSdroid": {
+      "task_id": 363689,
+      "problem_type": "binary",
+      "metric": "roc_auc",
+      "best_default_error": 0.014059197660630796,
+      "original_errors": [
+        0.015894937053314018,
+        0.014814219507621518,
+        0.01457453003238629,
+        0.01592595569128563,
+        0.01540075375290273,
+        0.015886829909298683,
+        0.015062016126871969,
+        0.014559020713400428,
+        0.014977772326017047
+      ],
+      "harbor_errors": [
+        0.014241784643236222,
+        0.015886829909298683,
+        0.01487484684547502,
+        0.015250595346358309,
+        0.015894937053314018,
+        0.015848056611834194,
+        0.01409444611287114,
+        0.01462458283456769,
+        0.014664061101076986
+      ],
+      "original_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "harbor_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "hiva_agnostic": {
+      "task_id": 363677,
+      "problem_type": "multiclass",
+      "metric": "log_loss",
+      "best_default_error": 0.17381306631526064,
+      "original_errors": [
+        0.17381307191567602,
+        0.17381307191567602,
+        0.17381307191567602,
+        0.17381307191567602,
+        0.17381307191567602,
+        0.17381307191567602,
+        0.17381307191567602,
+        0.17381307191567602,
+        0.17381307191567602
+      ],
+      "harbor_errors": [
+        0.17382268001169093,
+        0.17381307191567602,
+        0.17381307191567602,
+        0.17381307191567602,
+        0.17381307191567602,
+        0.17381307191567602,
+        0.17381307191567602,
+        0.17384479487042787,
+        0.17381307191567602
+      ],
+      "original_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "harbor_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "SDSS17": {
+      "task_id": 363699,
+      "problem_type": "multiclass",
+      "metric": "log_loss",
+      "best_default_error": 0.07330741218582691,
+      "original_errors": [
+        0.07681668473386843,
+        0.06985984336101478,
+        0.06920848868751851,
+        0.07675183354888208,
+        0.0702018679466976,
+        0.08114936797128937,
+        0.0711419829310166,
+        0.07801554362841043,
+        0.07005812208595305
+      ],
+      "harbor_errors": [
+        0.0766939653514183,
+        0.06982889050870059,
+        0.06947803685664006,
+        0.07745229054385552,
+        0.0757597439951302,
+        0.06715771018516693,
+        0.07169407861929813,
+        0.07335888841275914,
+        0.06984229254412805
+      ],
+      "original_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "harbor_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "website_phishing": {
+      "task_id": 363707,
+      "problem_type": "multiclass",
+      "metric": "log_loss",
+      "best_default_error": 0.23235150814363295,
+      "original_errors": [
+        0.2533809224835067,
+        0.23525723535373352,
+        0.3360072442467339,
+        0.21966540780371036,
+        0.3360072442467343,
+        0.25644640750942604,
+        0.23115514263168085,
+        0.2345982117990335,
+        0.2331291100619978
+      ],
+      "harbor_errors": [
+        0.24088386041291074,
+        0.2613995815817401,
+        0.23881874866726915,
+        0.23787525599571277,
+        0.2750261333988125,
+        0.2444083154959476,
+        0.3360072442467343,
+        0.3360072442467339,
+        0.23267517910004387
+      ],
+      "original_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "harbor_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "Another-Dataset-on-used-Fiat-500": {
+      "task_id": 363615,
+      "problem_type": "regression",
+      "metric": "rmse",
+      "best_default_error": 702.6109963219359,
+      "original_errors": [
+        696.9206682447618,
+        701.3678624417042,
+        711.7801182219422,
+        713.7697213120364,
+        714.0321204397226,
+        704.970482067476,
+        691.0125735470456,
+        725.4468431529002,
+        693.1554535262039
+      ],
+      "harbor_errors": [
+        691.0670722622972,
+        701.1115267681861,
+        690.4673761567968,
+        712.7260412862569,
+        723.2719776293034,
+        695.1245523829087,
+        701.5475802197889,
+        701.3199309351255,
+        699.9374919783395
+      ],
+      "original_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "harbor_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "physiochemical_protein": {
+      "task_id": 363693,
+      "problem_type": "regression",
+      "metric": "rmse",
+      "best_default_error": 3.506379508181325,
+      "original_errors": [
+        3.469211637803336,
+        3.521192113621477,
+        3.4837250641155917,
+        3.5325552318896367,
+        3.4814814432666625,
+        3.562846719558527,
+        3.4814814432666625,
+        3.5337047343904837,
+        3.4677944889574475
+      ],
+      "harbor_errors": [
+        3.4911009143894645,
+        3.5337047343904837,
+        3.48624193253308,
+        3.4814814432666625,
+        3.5151486326580397,
+        3.4837250641155917,
+        3.4752991560789335,
+        3.59601804030074,
+        3.4814814432666625
+      ],
+      "original_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "harbor_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "QSAR_fish_toxicity": {
+      "task_id": 363698,
+      "problem_type": "regression",
+      "metric": "rmse",
+      "best_default_error": 0.9169135943553836,
+      "original_errors": [
+        0.9012306563680386,
+        0.9080191960857844,
+        0.9081913269663479,
+        0.9079187139016962,
+        0.907024279113125,
+        0.9031045227484348,
+        0.8946270987208288,
+        0.9000541338803597,
+        0.9074300251520925
+      ],
+      "harbor_errors": [
+        0.907469299640207,
+        0.9016238204707177,
+        0.9027891269901994,
+        0.8889425436526358,
+        0.9010364759951703,
+        0.9031045227484348,
+        0.9091507789446358,
+        0.924589604407883,
+        0.9077591749890271
+      ],
+      "original_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "harbor_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "superconductivity": {
+      "task_id": 363705,
+      "problem_type": "regression",
+      "metric": "rmse",
+      "best_default_error": 9.258389469265996,
+      "original_errors": [
+        9.234797963580766,
+        9.370265173813067,
+        9.352854742921,
+        9.26006979394223,
+        9.311918978901705,
+        9.344483543531158,
+        9.315874797305517,
+        9.37357731853716,
+        9.41012356441348
+      ],
+      "harbor_errors": [
+        9.376074970010874,
+        9.35976220148338,
+        9.349118488900439,
+        9.311913816964127,
+        9.311918978901705,
+        9.315161407846375,
+        9.234182079768724,
+        9.482303474307864,
+        9.244242754205363
+      ],
+      "original_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "harbor_imputed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  }
+}

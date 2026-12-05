@@ -1,0 +1,122 @@
+[
+  {
+    "task": "tabarena/tabarena-v01-363613-r0-f0",
+    "native_error": 0.1399543843766644,
+    "status": "scored",
+    "harbor_verifier_cross_check_abs_diff": 0.0,
+    "agent_seconds": 162.6,
+    "input_tokens": 347699,
+    "cached_tokens": 325191,
+    "output_tokens": 13759
+  },
+  {
+    "task": "tabarena/tabarena-v01-363615-r0-f0",
+    "native_error": 714.0321204397226,
+    "status": "scored",
+    "harbor_verifier_cross_check_abs_diff": 0.0,
+    "agent_seconds": 62.6,
+    "input_tokens": 187531,
+    "cached_tokens": 174812,
+    "output_tokens": 6666
+  },
+  {
+    "task": "tabarena/tabarena-v01-363619-r0-f0",
+    "native_error": 0.12977764464746822,
+    "status": "scored",
+    "harbor_verifier_cross_check_abs_diff": 0.0,
+    "agent_seconds": 48.1,
+    "input_tokens": 220343,
+    "cached_tokens": 210344,
+    "output_tokens": 8266
+  },
+  {
+    "task": "tabarena/tabarena-v01-363626-r0-f0",
+    "native_error": 0.21769230769230763,
+    "status": "scored",
+    "harbor_verifier_cross_check_abs_diff": 0.0,
+    "agent_seconds": 123.1,
+    "input_tokens": 455813,
+    "cached_tokens": 438167,
+    "output_tokens": 13386
+  },
+  {
+    "task": "tabarena/tabarena-v01-363677-r0-f0",
+    "native_error": 0.17381307191567602,
+    "status": "scored",
+    "harbor_verifier_cross_check_abs_diff": 0.0,
+    "agent_seconds": 178.5,
+    "input_tokens": 300032,
+    "cached_tokens": 287333,
+    "output_tokens": 8556
+  },
+  {
+    "task": "tabarena/tabarena-v01-363682-r0-f0",
+    "native_error": 0.28802762398047266,
+    "status": "scored",
+    "harbor_verifier_cross_check_abs_diff": 0.0,
+    "agent_seconds": 65.4,
+    "input_tokens": 228298,
+    "cached_tokens": 216951,
+    "output_tokens": 7608
+  },
+  {
+    "task": "tabarena/tabarena-v01-363689-r0-f0",
+    "native_error": 0.01540075375290273,
+    "status": "scored",
+    "harbor_verifier_cross_check_abs_diff": 0.0,
+    "agent_seconds": 149.6,
+    "input_tokens": 212199,
+    "cached_tokens": 199270,
+    "output_tokens": 7737
+  },
+  {
+    "task": "tabarena/tabarena-v01-363693-r0-f0",
+    "native_error": 3.4814814432666625,
+    "status": "scored",
+    "harbor_verifier_cross_check_abs_diff": 0.0,
+    "agent_seconds": 434.7,
+    "input_tokens": 267795,
+    "cached_tokens": 251757,
+    "output_tokens": 7882
+  },
+  {
+    "task": "tabarena/tabarena-v01-363698-r0-f0",
+    "native_error": 0.907024279113125,
+    "status": "scored",
+    "harbor_verifier_cross_check_abs_diff": 0.0,
+    "agent_seconds": 192.1,
+    "input_tokens": 280975,
+    "cached_tokens": 263029,
+    "output_tokens": 9369
+  },
+  {
+    "task": "tabarena/tabarena-v01-363699-r0-f0",
+    "native_error": 0.0702018679466976,
+    "status": "scored",
+    "harbor_verifier_cross_check_abs_diff": 0.0,
+    "agent_seconds": 253.5,
+    "input_tokens": 293466,
+    "cached_tokens": 278751,
+    "output_tokens": 8722
+  },
+  {
+    "task": "tabarena/tabarena-v01-363705-r0-f0",
+    "native_error": 9.311918978901705,
+    "status": "scored",
+    "harbor_verifier_cross_check_abs_diff": 0.0,
+    "agent_seconds": 458.6,
+    "input_tokens": 849959,
+    "cached_tokens": 830452,
+    "output_tokens": 9699
+  },
+  {
+    "task": "tabarena/tabarena-v01-363707-r0-f0",
+    "native_error": 0.3360072442467343,
+    "status": "scored",
+    "harbor_verifier_cross_check_abs_diff": 0.0,
+    "agent_seconds": 41.6,
+    "input_tokens": 225693,
+    "cached_tokens": 215189,
+    "output_tokens": 7961
+  }
+]

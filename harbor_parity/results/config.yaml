@@ -1,0 +1,30 @@
+# Parity configuration (Harbor side). Working directory: src/tabarena.
+#   uv run tabarena --split parity --output-dir datasets/tabarena-parity
+#   harbor run -c tabarena_parity.yaml --job-name tabarena-parity-run1
+# One job = one parity run over the 12-task subset. The original side runs the same
+# agent, model, version, instruction, image and limits through native TabArena;
+# see README "Comparison with Original Benchmark (Parity)".
+# Credentials (Amazon Bedrock): AWS_BEARER_TOKEN_BEDROCK and AWS_REGION=us-east-1.
+jobs_dir: jobs
+n_attempts: 1
+retry:
+  max_retries: 0
+orchestrator:
+  type: local
+  n_concurrent_trials: 6
+environment:
+  type: modal
+  delete: true
+  kwargs:
+    app_name: tabarena-parity
+    sandbox_timeout_secs: 4200
+    sandbox_idle_timeout_secs: 600
+agents:
+  - name: claude-code
+    model_name: bedrock/us.anthropic.claude-haiku-5-5
+    # Bedrock is not inferred as an inference host; allow it explicitly (both sides).
+    extra_allowed_hosts: ["bedrock-runtime.us-east-1.amazonaws.com"]
+    kwargs:
+      version: '2.1.333'
+datasets:
+  - path: datasets/tabarena-parity

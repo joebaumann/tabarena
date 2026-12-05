@@ -41,3 +41,7 @@ Generate the parity tasks with the adapter (`uv run tabarena --split parity --ou
 The Harbor side runs `harbor run -c tabarena_parity.yaml` from the adapter. Both sides are aggregated with the adapter's parity aggregation script (mean improvability per run, failed submissions imputed with TabArena's default RandomForest error).
 
 If OpenML's split endpoint is unavailable, pass `--split-cache DIR` with copies of `splits_<task_id>.arff`. They are accepted only if their sha256 matches the hash recorded in the generated task's `tests/manifest.json`.
+
+## Results
+
+The parity results reported in the adapter (per-trial records for both sides, per-run results, oracle summary) are in [`results/`](results/README.md).

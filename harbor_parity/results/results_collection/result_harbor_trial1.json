@@ -1,0 +1,92 @@
+{
+  "side": "harbor",
+  "run": 1,
+  "mean_improvability_pct": 2.4982802811898135,
+  "failures_imputed": 0,
+  "per_task": {
+    "Amazon_employee_access": {
+      "task_id": 363613,
+      "problem_type": "binary",
+      "metric": "roc_auc",
+      "native_error": 0.13677452892966557,
+      "imputed_rf_default": false
+    },
+    "Bank_Customer_Churn": {
+      "task_id": 363619,
+      "problem_type": "binary",
+      "metric": "roc_auc",
+      "native_error": 0.12977764464746822,
+      "imputed_rf_default": false
+    },
+    "credit-g": {
+      "task_id": 363626,
+      "problem_type": "binary",
+      "metric": "roc_auc",
+      "native_error": 0.2189316239316239,
+      "imputed_rf_default": false
+    },
+    "Is-this-a-good-customer": {
+      "task_id": 363682,
+      "problem_type": "binary",
+      "metric": "roc_auc",
+      "native_error": 0.27632910638804553,
+      "imputed_rf_default": false
+    },
+    "NATICUSdroid": {
+      "task_id": 363689,
+      "problem_type": "binary",
+      "metric": "roc_auc",
+      "native_error": 0.014241784643236222,
+      "imputed_rf_default": false
+    },
+    "hiva_agnostic": {
+      "task_id": 363677,
+      "problem_type": "multiclass",
+      "metric": "log_loss",
+      "native_error": 0.17382268001169093,
+      "imputed_rf_default": false
+    },
+    "SDSS17": {
+      "task_id": 363699,
+      "problem_type": "multiclass",
+      "metric": "log_loss",
+      "native_error": 0.0766939653514183,
+      "imputed_rf_default": false
+    },
+    "website_phishing": {
+      "task_id": 363707,
+      "problem_type": "multiclass",
+      "metric": "log_loss",
+      "native_error": 0.24088386041291074,
+      "imputed_rf_default": false
+    },
+    "Another-Dataset-on-used-Fiat-500": {
+      "task_id": 363615,
+      "problem_type": "regression",
+      "metric": "rmse",
+      "native_error": 691.0670722622972,
+      "imputed_rf_default": false
+    },
+    "physiochemical_protein": {
+      "task_id": 363693,
+      "problem_type": "regression",
+      "metric": "rmse",
+      "native_error": 3.4911009143894645,
+      "imputed_rf_default": false
+    },
+    "QSAR_fish_toxicity": {
+      "task_id": 363698,
+      "problem_type": "regression",
+      "metric": "rmse",
+      "native_error": 0.907469299640207,
+      "imputed_rf_default": false
+    },
+    "superconductivity": {
+      "task_id": 363705,
+      "problem_type": "regression",
+      "metric": "rmse",
+      "native_error": 9.376074970010874,
+      "imputed_rf_default": false
+    }
+  }
+}

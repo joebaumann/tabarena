@@ -1,0 +1,313 @@
+{
+  "trials": 51,
+  "metric_optimal_mean": 1,
+  "exceptions": 0,
+  "per_task": [
+    {
+      "task": "tabarena/tabarena-v01-363612-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363613-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363614-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 2.2204460492503136e-16,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363615-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363616-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363618-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363619-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363620-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363621-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363623-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363624-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363625-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363626-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363627-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363628-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363629-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363630-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363631-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363632-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363671-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363672-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363673-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363674-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363675-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363676-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363677-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 2.2204460492503136e-16,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363678-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363679-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363681-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363682-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363683-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363684-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363685-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 2.2204460492503136e-16,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363686-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363689-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363691-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363693-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363694-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363696-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363697-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363698-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363699-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 2.2204460492503136e-16,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363700-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363702-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 2.2204460492503136e-16,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363704-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 2.2204460492503136e-16,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363705-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363706-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363707-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 2.2204460492503136e-16,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363708-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363711-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 2.2204460492503136e-16,
+      "exception": null
+    },
+    {
+      "task": "tabarena/tabarena-v01-363712-r0-f0",
+      "metric_optimal": 1,
+      "native_error": 0.0,
+      "exception": null
+    }
+  ]
+}

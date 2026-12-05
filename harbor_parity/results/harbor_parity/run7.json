@@ -1,0 +1,122 @@
+[
+  {
+    "task": "tabarena/tabarena-v01-363613-r0-f0",
+    "native_error": 0.13317315793940632,
+    "metric_optimal": 0,
+    "exception": null,
+    "agent_seconds": 165.8,
+    "input_tokens": 269307,
+    "cached_tokens": 253516,
+    "output_tokens": 11875
+  },
+  {
+    "task": "tabarena/tabarena-v01-363615-r0-f0",
+    "native_error": 701.5475802197889,
+    "metric_optimal": 0,
+    "exception": null,
+    "agent_seconds": 61.5,
+    "input_tokens": 161617,
+    "cached_tokens": 134699,
+    "output_tokens": 6256
+  },
+  {
+    "task": "tabarena/tabarena-v01-363619-r0-f0",
+    "native_error": 0.12930614146759534,
+    "metric_optimal": 0,
+    "exception": null,
+    "agent_seconds": 67.7,
+    "input_tokens": 257150,
+    "cached_tokens": 226142,
+    "output_tokens": 9554
+  },
+  {
+    "task": "tabarena/tabarena-v01-363626-r0-f0",
+    "native_error": 0.21730769230769242,
+    "metric_optimal": 0,
+    "exception": null,
+    "agent_seconds": 80.0,
+    "input_tokens": 290858,
+    "cached_tokens": 277912,
+    "output_tokens": 9967
+  },
+  {
+    "task": "tabarena/tabarena-v01-363677-r0-f0",
+    "native_error": 0.17381307191567602,
+    "metric_optimal": 0,
+    "exception": null,
+    "agent_seconds": 82.3,
+    "input_tokens": 224006,
+    "cached_tokens": 212768,
+    "output_tokens": 8538
+  },
+  {
+    "task": "tabarena/tabarena-v01-363682-r0-f0",
+    "native_error": 0.26433291659224856,
+    "metric_optimal": 0,
+    "exception": null,
+    "agent_seconds": 59.6,
+    "input_tokens": 251659,
+    "cached_tokens": 240700,
+    "output_tokens": 8769
+  },
+  {
+    "task": "tabarena/tabarena-v01-363689-r0-f0",
+    "native_error": 0.01409444611287114,
+    "metric_optimal": 0,
+    "exception": null,
+    "agent_seconds": 133.4,
+    "input_tokens": 225393,
+    "cached_tokens": 211343,
+    "output_tokens": 7145
+  },
+  {
+    "task": "tabarena/tabarena-v01-363693-r0-f0",
+    "native_error": 3.4752991560789335,
+    "metric_optimal": 0,
+    "exception": null,
+    "agent_seconds": 481.9,
+    "input_tokens": 271473,
+    "cached_tokens": 255557,
+    "output_tokens": 8148
+  },
+  {
+    "task": "tabarena/tabarena-v01-363698-r0-f0",
+    "native_error": 0.9091507789446358,
+    "metric_optimal": 0,
+    "exception": null,
+    "agent_seconds": 42.6,
+    "input_tokens": 107777,
+    "cached_tokens": 102045,
+    "output_tokens": 4299
+  },
+  {
+    "task": "tabarena/tabarena-v01-363699-r0-f0",
+    "native_error": 0.07169407861929813,
+    "metric_optimal": 0,
+    "exception": null,
+    "agent_seconds": 55.9,
+    "input_tokens": 172187,
+    "cached_tokens": 161099,
+    "output_tokens": 8083
+  },
+  {
+    "task": "tabarena/tabarena-v01-363705-r0-f0",
+    "native_error": 9.234182079768724,
+    "metric_optimal": 0,
+    "exception": null,
+    "agent_seconds": 106.7,
+    "input_tokens": 135680,
+    "cached_tokens": 123712,
+    "output_tokens": 5354
+  },
+  {
+    "task": "tabarena/tabarena-v01-363707-r0-f0",
+    "native_error": 0.3360072442467343,
+    "metric_optimal": 0,
+    "exception": null,
+    "agent_seconds": 49.6,
+    "input_tokens": 223039,
+    "cached_tokens": 207009,
+    "output_tokens": 7877
+  }
+]
