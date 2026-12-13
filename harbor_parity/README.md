@@ -15,7 +15,7 @@ The Harbor verifier is never used for scoring. Each trial also re-scores the nat
 ## Setup
 
 ```bash
-git checkout harbor-parity
+git checkout 154760f69bda306c9ffa807f8ab66b721171dcc0
 uv venv --python 3.12 .venv-parity
 uv pip install --prerelease=allow --python .venv-parity/bin/python \
   'harbor[modal]==0.26.0' 'numpy==2.2.6' 'pandas==2.2.3' 'scikit-learn==1.7.2' \
@@ -33,15 +33,15 @@ Generate the parity tasks with the adapter (`uv run tabarena --split parity --ou
 .venv-parity/bin/python harbor_parity/native_parity.py check-data \
   --task-dir <adapter>/datasets/tabarena-parity/tabarena-v01-* --output data_check.json
 
-# 2. One original-side run (repeat with run2, run3)
+# 2. One original-side run (repeat with distinct run names through run9)
 .venv-parity/bin/python harbor_parity/run_parity.py \
   --tasks-dir <adapter>/datasets/tabarena-parity --output-dir parity-runs/run1 --run-label run1
 ```
 
-The Harbor side runs `harbor run -c tabarena_parity.yaml` from the adapter. Both sides are aggregated with the adapter's parity aggregation script (mean improvability per run, failed submissions imputed with TabArena's default RandomForest error).
+The Harbor side runs `harbor run -c tabarena_parity.yaml` from the adapter. The adapter's `scripts/parity_aggregate.py` applies the same reference-relative reward to both sides and averages over tasks. Invalid submissions receive zero reward. Only the secondary improvability statistic uses the default RandomForest error for invalid submissions.
 
 If OpenML's split endpoint is unavailable, pass `--split-cache DIR` with copies of `splits_<task_id>.arff`. They are accepted only if their sha256 matches the hash recorded in the generated task's `tests/manifest.json`.
 
 ## Results
 
-The parity results reported in the adapter (per-trial records for both sides, per-run results, oracle summary) are in [`results/`](results/README.md).
+The [published results](results/README.md) include the original trial records for both sides, the oracle summary and rewards derived offline from the native errors. The pinned runner commit predates the results directory.

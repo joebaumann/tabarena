@@ -9,84 +9,98 @@
       "problem_type": "binary",
       "metric": "roc_auc",
       "native_error": 0.13528665516999605,
-      "imputed_rf_default": false
+      "imputed_rf_default": false,
+      "reward": 0.9449614583599701
     },
     "Bank_Customer_Churn": {
       "task_id": 363619,
       "problem_type": "binary",
       "metric": "roc_auc",
       "native_error": 0.1287275793304099,
-      "imputed_rf_default": false
+      "imputed_rf_default": false,
+      "reward": 0.9581794598880485
     },
     "credit-g": {
       "task_id": 363626,
       "problem_type": "binary",
       "metric": "roc_auc",
       "native_error": 0.23277777777777775,
-      "imputed_rf_default": false
+      "imputed_rf_default": false,
+      "reward": 0.8903983844317966
     },
     "Is-this-a-good-customer": {
       "task_id": 363682,
       "problem_type": "binary",
       "metric": "roc_auc",
       "native_error": 0.27713282133714356,
-      "imputed_rf_default": false
+      "imputed_rf_default": false,
+      "reward": 0.970569280343716
     },
     "NATICUSdroid": {
       "task_id": 363689,
       "problem_type": "binary",
       "metric": "roc_auc",
       "native_error": 0.01462458283456769,
-      "imputed_rf_default": false
+      "imputed_rf_default": false,
+      "reward": 0.9613400819474652
     },
     "hiva_agnostic": {
       "task_id": 363677,
       "problem_type": "multiclass",
       "metric": "log_loss",
       "native_error": 0.17384479487042787,
-      "imputed_rf_default": false
+      "imputed_rf_default": false,
+      "reward": 0.9998174891851616
     },
     "SDSS17": {
       "task_id": 363699,
       "problem_type": "multiclass",
       "metric": "log_loss",
       "native_error": 0.07335888841275914,
-      "imputed_rf_default": false
+      "imputed_rf_default": false,
+      "reward": 0.9992982959795874
     },
     "website_phishing": {
       "task_id": 363707,
       "problem_type": "multiclass",
       "metric": "log_loss",
       "native_error": 0.3360072442467339,
-      "imputed_rf_default": false
+      "imputed_rf_default": false,
+      "reward": 0.6915074365867381
     },
     "Another-Dataset-on-used-Fiat-500": {
       "task_id": 363615,
       "problem_type": "regression",
       "metric": "rmse",
       "native_error": 701.3199309351255,
-      "imputed_rf_default": false
+      "imputed_rf_default": false,
+      "reward": 1.0
     },
     "physiochemical_protein": {
       "task_id": 363693,
       "problem_type": "regression",
       "metric": "rmse",
       "native_error": 3.59601804030074,
-      "imputed_rf_default": false
+      "imputed_rf_default": false,
+      "reward": 0.9750728358103792
     },
     "QSAR_fish_toxicity": {
       "task_id": 363698,
       "problem_type": "regression",
       "metric": "rmse",
       "native_error": 0.924589604407883,
-      "imputed_rf_default": false
+      "imputed_rf_default": false,
+      "reward": 0.991697927365931
     },
     "superconductivity": {
       "task_id": 363705,
       "problem_type": "regression",
       "metric": "rmse",
       "native_error": 9.482303474307864,
-      "imputed_rf_default": false
+      "imputed_rf_default": false,
+      "reward": 0.9763861169758425
     }
-  }
+  },
+  "mean_reward": 0.9466023972395531,
+  "reward_source": "derived from recorded native errors"
 }
