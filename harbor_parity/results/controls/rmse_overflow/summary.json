@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-16",
+  "harbor_version": "0.28.0",
+  "modal_version": "1.6.4",
+  "verifier_environment_mode": "separate",
+  "verifier_sha256": "a2cbe1942d3d520f007efdfdf9ce38a83215b2be67b690b82b312747c1585856",
+  "task": "tabarena/tabarena-v01-363612-r0-f0",
+  "trial": "tabarena-v01-363612-r0-f0__Ko6J83n",
+  "task_digest": "sha256:8ebc481f217a8d89eab70993517f1150aaab75d85b7eb096c240aea9a7a564e9",
+  "reward_valid": true,
+  "reward": 0.0,
+  "metric_optimal": 0,
+  "exception": null,
+  "source_task_digest": "sha256:cec3ce83c11f10d63c8b4470ad738dbb2915868d4b76a4be023efb7bf744d8d3",
+  "predict_sha256": "4d0bbea0edcafd70d798252dab38835e7d7cb18befc2c50bff829b9c842b2fbc",
+  "status": "invalid_submission"
+}

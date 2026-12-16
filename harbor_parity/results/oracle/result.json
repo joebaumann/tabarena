@@ -1,365 +1,575 @@
 {
+  "date": "2026-12-16",
+  "harbor_version": "0.28.0",
+  "modal_version": "1.6.4",
+  "verifier_environment_mode": "separate",
+  "verifier_sha256": "a2cbe1942d3d520f007efdfdf9ce38a83215b2be67b690b82b312747c1585856",
+  "dataset_manifest_sha256": "92477349ae4820655f8f764eb2e0dad3689ffdd9ae678aa51ff3ce36bf2c5d21",
   "trials": 51,
+  "reward_mean": 1.0,
   "metric_optimal_mean": 1,
   "exceptions": 0,
   "per_task": [
     {
       "task": "tabarena/tabarena-v01-363612-r0-f0",
+      "trial": "tabarena-v01-363612-r0-f0__a53ZF29",
+      "task_digest": "sha256:cec3ce83c11f10d63c8b4470ad738dbb2915868d4b76a4be023efb7bf744d8d3",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363613-r0-f0",
+      "trial": "tabarena-v01-363613-r0-f0__zTX8Ahn",
+      "task_digest": "sha256:d3ec80b80fe9c9fe779a09ecadbaee37812ce6cd03e95ccfb4ba5172808654dd",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363614-r0-f0",
+      "trial": "tabarena-v01-363614-r0-f0__fhidVui",
+      "task_digest": "sha256:e2050cddaf4914134611b8f8e55aa03b726a2b262e29db43bb26edc959532a14",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 2.2204460492503136e-16,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 2.2204460492503136e-16,
+      "native_optimum_error": 2.2204460492503136e-16
     },
     {
       "task": "tabarena/tabarena-v01-363615-r0-f0",
+      "trial": "tabarena-v01-363615-r0-f0__m75Uiby",
+      "task_digest": "sha256:d1a7292308adab852ec6c35aaaf3e685dd02926ac0058f834207b1e1628da1ea",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363616-r0-f0",
+      "trial": "tabarena-v01-363616-r0-f0__NfbsCbw",
+      "task_digest": "sha256:2a676f98404f774cbf5be924968672709ed7b5b5296603329547d6188d0e9303",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363618-r0-f0",
+      "trial": "tabarena-v01-363618-r0-f0__msdFkAz",
+      "task_digest": "sha256:0eddea3a0dcda0b629bbb9f6a2b14514ba4a382b1597b51696bd73d06af1d5d1",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363619-r0-f0",
+      "trial": "tabarena-v01-363619-r0-f0__SDjnNN3",
+      "task_digest": "sha256:2a7f7ef10e9b373eb5c7d85165034f61d4686dae9841c83c1c9a047d9a94e744",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363620-r0-f0",
+      "trial": "tabarena-v01-363620-r0-f0__vFkk5Df",
+      "task_digest": "sha256:820b956a28c6357e347876d3e9d68126fc1e58af737e43b8c26faf67258f369d",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363621-r0-f0",
+      "trial": "tabarena-v01-363621-r0-f0__SzYW9Dr",
+      "task_digest": "sha256:014ac63ba0db1c4522d060812e0ff9d499b9c168b4c53713cd6958cb1490d959",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363623-r0-f0",
+      "trial": "tabarena-v01-363623-r0-f0__bsYTmBk",
+      "task_digest": "sha256:c15038c98aa2c2bcd901dffb7d64dde4072b777c0a3ff9f59166f0fbfc7850b3",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363624-r0-f0",
+      "trial": "tabarena-v01-363624-r0-f0__K83BP7Z",
+      "task_digest": "sha256:2f11a58a8e08935dc200ac33539d4ee4aaea7a4964b38e8bdd9d00b693d13e04",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363625-r0-f0",
+      "trial": "tabarena-v01-363625-r0-f0__RiSN3XB",
+      "task_digest": "sha256:73b1c660298151c7ca1d4e968e31ae761a8f59465f1a015a0584cb630e35109b",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363626-r0-f0",
+      "trial": "tabarena-v01-363626-r0-f0__tcgXq8J",
+      "task_digest": "sha256:8e4fd8af40243a94178e125dbc99d254365a93e785e86c62bba30611a4f4396b",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363627-r0-f0",
+      "trial": "tabarena-v01-363627-r0-f0__9RuSfQM",
+      "task_digest": "sha256:5db0c51b556ba469ac04852e1a2080b2d3c391ab9d82acc76c8ce39694c3d665",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363628-r0-f0",
+      "trial": "tabarena-v01-363628-r0-f0__hGxPnWm",
+      "task_digest": "sha256:2f57282576dc64951ef11064efdf917a5f1b24c7c965b4eda1634f0449ee46f0",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363629-r0-f0",
+      "trial": "tabarena-v01-363629-r0-f0__3exp8Dj",
+      "task_digest": "sha256:5ff8f3f3d6103e634583c8637a6d0d569f92807d7a2ef822fd018b4a213119a3",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363630-r0-f0",
+      "trial": "tabarena-v01-363630-r0-f0__RPybB5X",
+      "task_digest": "sha256:13d29b9b0acf0cebf970b707ad32b7e287b68bd8d549ebb6daa71212c7484166",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363631-r0-f0",
+      "trial": "tabarena-v01-363631-r0-f0__z8qsryh",
+      "task_digest": "sha256:147a402be28855aaf42c318fe57d62475c5067fb387e29a7286199cec7a2595b",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363632-r0-f0",
+      "trial": "tabarena-v01-363632-r0-f0__HiTdpCV",
+      "task_digest": "sha256:50d6778a35443fcb9a6fcd582d98f76d7bee8439d6e97bdbea8e7b601b94c098",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363671-r0-f0",
+      "trial": "tabarena-v01-363671-r0-f0__avdiYx4",
+      "task_digest": "sha256:a2f1106dfdb2d87255debf841d158d4416431f136ec7cbbe7404245dbbedd186",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363672-r0-f0",
+      "trial": "tabarena-v01-363672-r0-f0__7M3TRJ7",
+      "task_digest": "sha256:1369a062a429a19ebf8cd280a06a5b7218176cef1a2389615d7f5d7186dc394e",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363673-r0-f0",
+      "trial": "tabarena-v01-363673-r0-f0__DFoex6C",
+      "task_digest": "sha256:858ed860316e89f1cdaefd7e9f719a4ddace7a9d4c4d992c088d158994c923ae",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363674-r0-f0",
+      "trial": "tabarena-v01-363674-r0-f0__NopQwMG",
+      "task_digest": "sha256:3178d25ef4cc12b1fbcc810a4a22667df5b2d6f33e0821460f54ec2ce0139723",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363675-r0-f0",
+      "trial": "tabarena-v01-363675-r0-f0__KVt6NhK",
+      "task_digest": "sha256:de5bb678fa9a1960a056c4d36546dcfe7143a5b243300fc531ff17d62d9c3882",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363676-r0-f0",
+      "trial": "tabarena-v01-363676-r0-f0__X63r4zq",
+      "task_digest": "sha256:91197753cf98318e1590f445986c2a94a6e6cee72fccab61ab2238ad9159f9e2",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363677-r0-f0",
+      "trial": "tabarena-v01-363677-r0-f0__mfCssJk",
+      "task_digest": "sha256:fa9d5e877c1be461b08e0223a0f8200eeec4c0f416c94a7d4e0f49083d6151e9",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 2.2204460492503136e-16,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 2.2204460492503136e-16,
+      "native_optimum_error": 2.2204460492503136e-16
     },
     {
       "task": "tabarena/tabarena-v01-363678-r0-f0",
+      "trial": "tabarena-v01-363678-r0-f0__GDTLn2J",
+      "task_digest": "sha256:3504f405155911ca8a7e8f9c11502bd9dcdd88894550408a0b39b49edf4a9225",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363679-r0-f0",
+      "trial": "tabarena-v01-363679-r0-f0__3cRhbg8",
+      "task_digest": "sha256:992986f1a1db3989e93d62f61fa6243aef4480cc890893cb0b1482c5fb4eb93f",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363681-r0-f0",
+      "trial": "tabarena-v01-363681-r0-f0__YhhtAwg",
+      "task_digest": "sha256:0ddba4f379c1875e43b5e1c376056a633007f65352bddde0d2117b331889cccf",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363682-r0-f0",
+      "trial": "tabarena-v01-363682-r0-f0__GUeXa6w",
+      "task_digest": "sha256:963b44815a23f11ef7f9188c5c7a23c23817d07c3b110ad73e84b0a8c2d9f72e",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363683-r0-f0",
+      "trial": "tabarena-v01-363683-r0-f0__gSVgSuE",
+      "task_digest": "sha256:96d3fb94c0af8ad6e4fe78d809c2c7244d93bbb6ecdca64907ae61f6301c7db6",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363684-r0-f0",
+      "trial": "tabarena-v01-363684-r0-f0__exkrgGz",
+      "task_digest": "sha256:d8481b11b9e826b48fc5b734d22684663372d6b1af23ee30c1f085b73a14737d",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363685-r0-f0",
+      "trial": "tabarena-v01-363685-r0-f0__kc5dKvU",
+      "task_digest": "sha256:d72fc15d5bd36be4e19b09609f592a3bbb1c78947925c7bb973dc1ba34e1f58f",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 2.2204460492503136e-16,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 2.2204460492503136e-16,
+      "native_optimum_error": 2.2204460492503136e-16
     },
     {
       "task": "tabarena/tabarena-v01-363686-r0-f0",
+      "trial": "tabarena-v01-363686-r0-f0__avLxfFh",
+      "task_digest": "sha256:4a30d62522dc62c129134eb803e3a168e4969b6a6cf6b4d8b75168b3decbc436",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363689-r0-f0",
+      "trial": "tabarena-v01-363689-r0-f0__FjdHaD2",
+      "task_digest": "sha256:5a8380504b054d4634302857d1f1758560401314787d2014c594e680fcc87954",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363691-r0-f0",
+      "trial": "tabarena-v01-363691-r0-f0__HGHZvAm",
+      "task_digest": "sha256:9ed2c38aa8fbf90c559f09a1fe0b96012804afcc7898c8b5d815ae148e20bf5f",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363693-r0-f0",
+      "trial": "tabarena-v01-363693-r0-f0__VX25vns",
+      "task_digest": "sha256:8561324b169c058f5bd35ed6906969048cb5cc847256cb61a6e5e7647b0bafe8",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363694-r0-f0",
+      "trial": "tabarena-v01-363694-r0-f0__Jc5qKkW",
+      "task_digest": "sha256:a8550c794a7209dc136e6de49756d256946f34a0b86917b43b117d6309d4854f",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363696-r0-f0",
+      "trial": "tabarena-v01-363696-r0-f0__AmNvfDQ",
+      "task_digest": "sha256:3403b7016fba5bdf65d8a5c2aed283216957b4899fd1b18599baa9d38ec0a86c",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363697-r0-f0",
+      "trial": "tabarena-v01-363697-r0-f0__GdUx3DD",
+      "task_digest": "sha256:d17c471d258632c62a81ad6cd9395ed65cc138f649bbc46ca462704c222f836e",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363698-r0-f0",
+      "trial": "tabarena-v01-363698-r0-f0__nd7aYo4",
+      "task_digest": "sha256:d659dfd46bd5c10638eb023ff2b647707b133846c7d953367323969b0b5d09b5",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363699-r0-f0",
+      "trial": "tabarena-v01-363699-r0-f0__uRpgnGw",
+      "task_digest": "sha256:2f0ce80baa499e3cb8c47dda11cbd5ee1af56d6b848819b906c71ec470b2abe7",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 2.2204460492503136e-16,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 2.2204460492503136e-16,
+      "native_optimum_error": 2.2204460492503136e-16
     },
     {
       "task": "tabarena/tabarena-v01-363700-r0-f0",
+      "trial": "tabarena-v01-363700-r0-f0__ti57FpD",
+      "task_digest": "sha256:38d8153920006ef673224996239974e1f6839e7137a17b400a716c6bdde15f67",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363702-r0-f0",
+      "trial": "tabarena-v01-363702-r0-f0__ffNEqs5",
+      "task_digest": "sha256:5575b4bf84cc2ae8c80eb8b0b8d71d264456f54fffe33e254219cfee890716e1",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 2.2204460492503136e-16,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 2.2204460492503136e-16,
+      "native_optimum_error": 2.2204460492503136e-16
     },
     {
       "task": "tabarena/tabarena-v01-363704-r0-f0",
+      "trial": "tabarena-v01-363704-r0-f0__WM7SGtu",
+      "task_digest": "sha256:18bdac0208606fe96f8882750f98c86e63068a31d752fec4250c1d208fab0818",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 2.2204460492503136e-16,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 2.2204460492503136e-16,
+      "native_optimum_error": 2.2204460492503136e-16
     },
     {
       "task": "tabarena/tabarena-v01-363705-r0-f0",
+      "trial": "tabarena-v01-363705-r0-f0__bTCaHND",
+      "task_digest": "sha256:a4a56bf672de442f03275a2ee898f4315f963452639c025511cbf210e24c4f8d",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363706-r0-f0",
+      "trial": "tabarena-v01-363706-r0-f0__DztkyBs",
+      "task_digest": "sha256:ad8e36d919df5f2fb1675f6cb249d5652606ac050216d7ea723efed1a7333d22",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363707-r0-f0",
+      "trial": "tabarena-v01-363707-r0-f0__gsmE7ze",
+      "task_digest": "sha256:03731854d185e206f4394e90cba4e37a1e6dbcbe233e2878ab79b3e8fbd83f0e",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 2.2204460492503136e-16,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 2.2204460492503136e-16,
+      "native_optimum_error": 2.2204460492503136e-16
     },
     {
       "task": "tabarena/tabarena-v01-363708-r0-f0",
+      "trial": "tabarena-v01-363708-r0-f0__Nae3mAR",
+      "task_digest": "sha256:9a7ae8be0f8e7f4c6899270a0af161647ad73e0916eade196b80ffae51e6686a",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     },
     {
       "task": "tabarena/tabarena-v01-363711-r0-f0",
+      "trial": "tabarena-v01-363711-r0-f0__Hxh7pez",
+      "task_digest": "sha256:eb3c35197eac6be71f62c9c1d72d7cd3d5f1c410ea6d29d202adef4914903bd6",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 2.2204460492503136e-16,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 2.2204460492503136e-16,
+      "native_optimum_error": 2.2204460492503136e-16
     },
     {
       "task": "tabarena/tabarena-v01-363712-r0-f0",
+      "trial": "tabarena-v01-363712-r0-f0__RwSAoDh",
+      "task_digest": "sha256:337cf896095dad0179eb88de13b235f40670eb739cc03477dd053d184467f3d1",
+      "reward_valid": true,
+      "reward": 1.0,
       "metric_optimal": 1,
-      "native_error": 0.0,
       "exception": null,
-      "derived_reward": 1.0
+      "native_error": 0.0,
+      "native_optimum_error": 0.0
     }
-  ],
-  "derived_reward_mean": 1.0
+  ]
 }

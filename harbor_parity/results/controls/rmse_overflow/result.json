@@ -1,0 +1,7 @@
+{
+  "status": "invalid_submission",
+  "metric_optimal": 0,
+  "error": "Predictions overflowed the native RMSE calculation",
+  "best_default_error": 1.4270140038469383,
+  "reward": 0.0
+}
