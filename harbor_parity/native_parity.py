@@ -74,11 +74,13 @@ try:
         query.chmod(0o555)
         scratch.mkdir(mode=0o700); os.chown(scratch, verifier.PREDICT_UID, verifier.PREDICT_GID)
         predicted = verifier.run_predictor(bundle, query, scratch)
+        if predicted.is_symlink() or not predicted.is_file():
+            raise verifier.InvalidSubmission("Expected a regular predictions.json")
         shutil.copyfile(predicted, out / "predictions.json")
         status = {**status, "status": "predicted"}
         log = base / "predictor.log"
         if log.exists(): shutil.copyfile(log, out / "predictor.log")
-except Exception as exc:
+except verifier.InvalidSubmission as exc:
     status = {**status, "status": "invalid_submission", "error": f"{type(exc).__name__}: {exc}"[-3000:]}
 (out / "status.json").write_text(json.dumps(status))
 '''
@@ -338,8 +340,12 @@ async def remote_predict(task, env_config, plan, submission, query_dir, output, 
     try:
         await asyncio.wait_for(env.start(force_build=False), timeout=float(task.config.environment.build_timeout_sec))
         await env.set_network_policy(plan.verifier_phase)
-        await env.exec("rm -rf /workspace/submission /tmp/native && mkdir -p /workspace/submission /tmp/native/query",
-                       user="root")
+        setup = await env.exec(
+            "rm -rf /workspace/submission /tmp/native && mkdir -p /workspace/submission /tmp/native/query",
+            user="root",
+        )
+        if setup.return_code != 0:
+            raise RuntimeError(f"Prediction sandbox setup failed (exit {setup.return_code})")
         if any(submission.iterdir()):
             await env.upload_dir(submission, "/workspace/submission")
         await env.upload_dir(query_dir, "/tmp/native/query")
@@ -350,6 +356,8 @@ async def remote_predict(task, env_config, plan, submission, query_dir, output, 
         result = await env.exec("cd /tmp/native && python -I predict_helper.py", user="root", timeout_sec=300)
         pred["helper_return_code"] = result.return_code
         pred["helper_stderr_tail"] = (result.stderr or "")[-2000:]
+        if result.return_code != 0:
+            raise RuntimeError(f"Prediction helper failed (exit {result.return_code})")
         local_out.mkdir()
         await env.download_dir("/tmp/native/out", local_out)
         pred["seconds"] = time.monotonic() - started
@@ -437,8 +445,10 @@ class Runner:
         status, out = self.loop.run(remote_predict(self.task, self.env_config, self.plan, submission,
                                                    query, self.output, self.protocol))
         self.protocol["predict"]["status"] = status
-        if status.get("status") != "predicted":
+        if status.get("status") == "invalid_submission":
             raise InvalidSubmission(status.get("error", "prediction failed"))
+        if status.get("status") != "predicted":
+            raise RuntimeError(f"Unexpected prediction helper status: {status.get('status')!r}")
         rows_out = len(X)
         width = 1 if self.metadata["problem_type"] == "regression" else len(self.metadata["classes"])
         limit = min(self.verifier.MAX_OUTPUT_BYTES, 1024 * 1024 + rows_out * width * 32)

@@ -14,8 +14,9 @@ The Harbor verifier is never used for scoring. Each trial also re-scores the nat
 
 ## Setup
 
+The published runs used `154760f69bda306c9ffa807f8ab66b721171dcc0`. For new runs, use the revision linked in the adapter README, which leaves prediction setup failures unscored.
+
 ```bash
-git checkout 154760f69bda306c9ffa807f8ab66b721171dcc0
 uv venv --python 3.12 .venv-parity
 uv pip install --prerelease=allow --python .venv-parity/bin/python \
   'harbor[modal]==0.26.0' 'numpy==2.2.6' 'pandas==2.2.3' 'scikit-learn==1.7.2' \
