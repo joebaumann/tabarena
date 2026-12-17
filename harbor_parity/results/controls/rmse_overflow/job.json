@@ -1,9 +1,9 @@
 {
     "schema_version": 1,
-    "id": "27756675-d547-43a0-9a12-c7ffaeaa425e",
-    "started_at": "2026-12-16T11:53:05.834933",
-    "updated_at": "2026-12-16T11:53:27.855106",
-    "finished_at": "2026-12-16T11:53:27.855106",
+    "id": "484811f2-4962-49d0-8576-8e6d583bf16f",
+    "started_at": "2026-12-17T11:13:32.326229",
+    "updated_at": "2026-12-17T11:13:57.392925",
+    "finished_at": "2026-12-17T11:13:57.392925",
     "n_total_trials": 1,
     "stats": {
         "n_completed_trials": 1,
@@ -25,7 +25,7 @@
                 "reward_stats": {
                     "reward": {
                         "0.0": [
-                            "tabarena-v01-363612-r0-f0__Ko6J83n"
+                            "tabarena-v01-363612-r0-f0__5cuE3dm"
                         ]
                     }
                 },

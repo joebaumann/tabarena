@@ -1,0 +1,31 @@
+{
+  "status": "scored",
+  "runtime": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.7.2",
+    "autogluon.core": "1.6.4b20261109",
+    "autogluon.common": "1.6.4b20261109",
+    "autogluon.features": "1.6.4b20261109"
+  },
+  "verifier_sha256": "df9d0c2568794be2423b456b45690ab243ca3b8896c0e0bbbaa067c7aa2988ee",
+  "native_error": 0.5,
+  "native_optimum_error": 0.0,
+  "metric_optimal": 0,
+  "native_metric": "roc_auc",
+  "metric_direction": "lower_is_better",
+  "probability_dtype": "float64",
+  "n_test": 250,
+  "classes": [
+    "No",
+    "Yes"
+  ],
+  "submission_sha256": {
+    "answers.json": "b5b7966f2cb92a44b51e1e0f74305a4d64d0b65f25149f741d43a903e070e36a",
+    "predict.py": "a4ca91514b0e8595649cffa9098edfd9c0fb5a7dc0cdc2833d5a296ba82babe6"
+  },
+  "prediction_boundary": "Linux low-privilege Python child; no-network Harbor verifier",
+  "test_permutation": "numpy.default_rng(0).permutation(n); inverse restored",
+  "best_default_error": 0.2689473684210526,
+  "reward": 0.5378947368421052
+}

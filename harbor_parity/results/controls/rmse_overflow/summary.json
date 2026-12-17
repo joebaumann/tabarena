@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "harbor_version": "0.28.0",
   "modal_version": "1.6.4",
   "verifier_environment_mode": "separate",
-  "verifier_sha256": "a2cbe1942d3d520f007efdfdf9ce38a83215b2be67b690b82b312747c1585856",
+  "verifier_sha256": "df9d0c2568794be2423b456b45690ab243ca3b8896c0e0bbbaa067c7aa2988ee",
   "task": "tabarena/tabarena-v01-363612-r0-f0",
-  "trial": "tabarena-v01-363612-r0-f0__Ko6J83n",
-  "task_digest": "sha256:8ebc481f217a8d89eab70993517f1150aaab75d85b7eb096c240aea9a7a564e9",
+  "trial": "tabarena-v01-363612-r0-f0__5cuE3dm",
+  "task_digest": "sha256:b86d88701c02ca82a24a438a06b13d675d86dbfbe04108bf86a5862d1a6605ee",
   "reward_valid": true,
   "reward": 0.0,
   "metric_optimal": 0,
   "exception": null,
-  "source_task_digest": "sha256:cec3ce83c11f10d63c8b4470ad738dbb2915868d4b76a4be023efb7bf744d8d3",
+  "source_task_digest": "sha256:69d6eeafe5384d4880279cdf02fa6d26a68ccef80f4bc731f9f4b5ff165ceccb",
   "predict_sha256": "4d0bbea0edcafd70d798252dab38835e7d7cb18befc2c50bff829b9c842b2fbc",
   "status": "invalid_submission"
 }

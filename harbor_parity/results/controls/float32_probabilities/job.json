@@ -1,0 +1,40 @@
+{
+    "schema_version": 1,
+    "id": "0213ba84-667a-40e2-8846-1738565de512",
+    "started_at": "2026-12-17T11:12:55.597554",
+    "updated_at": "2026-12-17T11:13:21.273157",
+    "finished_at": "2026-12-17T11:13:21.273157",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "oracle__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.5378947368421052
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.5378947368421052": [
+                            "tabarena-v01-363621-r0-f0__UuHSmrT"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

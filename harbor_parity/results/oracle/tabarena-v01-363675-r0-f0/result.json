@@ -8,7 +8,7 @@
     "autogluon.common": "1.6.4b20261109",
     "autogluon.features": "1.6.4b20261109"
   },
-  "verifier_sha256": "a2cbe1942d3d520f007efdfdf9ce38a83215b2be67b690b82b312747c1585856",
+  "verifier_sha256": "df9d0c2568794be2423b456b45690ab243ca3b8896c0e0bbbaa067c7aa2988ee",
   "native_error": 0.0,
   "native_optimum_error": 0.0,
   "metric_optimal": 1,

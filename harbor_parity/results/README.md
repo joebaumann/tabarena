@@ -13,11 +13,12 @@ Rewards use the original native errors. For a scored submission with error `e` a
 - `results_collection/` contains the per-run results and the full-precision arrays in `parity_summary.json`. Run the adapter's `scripts/parity_aggregate.py` on the two sets of run files to reproduce the table.
 - `config.yaml` contains the Harbor parity configuration.
 
-## Oracle and invalid submission
+## Oracle and submission checks
 
-On 2026-12-16, Harbor 0.28.0 with Modal 1.6.4 ran all 51 TabArena-Lite tasks with the updated verifier in a separate environment. All 51 earned reward 1.0 and matched the native scorer's optimum, including the floating-point floor for log loss. Harbor reported no exceptions.
+On 2026-12-17, Harbor 0.28.0 with Modal 1.6.4 ran all 51 TabArena-Lite tasks with the updated verifier in a separate environment. All 51 earned reward 1.0 and matched the native scorer's optimum, including the floating-point floor for log loss. Harbor reported no exceptions.
 
 - [Oracle summary](oracle/result.json) lists the task digests, native errors and rewards. Each `oracle/<task-id>/` contains the verifier's original `reward.txt` and `result.json`. [Harbor job](oracle/job.json) · [Terminal output](oracle/console.txt)
 - [Invalid submission](controls/rmse_overflow/summary.json) ran separately. To reproduce it, copy `tabarena-v01-363612-r0-f0` (airfoil_self_noise), replace only `solution/predict.py` with [this predictor](controls/rmse_overflow/predict.py), and run the oracle on that copy. The finite predictions of `1e200` overflow RMSE. The verifier reported [invalid_submission](controls/rmse_overflow/result.json) and wrote [0.0](controls/rmse_overflow/reward.txt). [Harbor counted the zero](controls/rmse_overflow/job.json) with no exception.
+- [Float32 probabilities](controls/float32_probabilities/summary.json) ran separately on `tabarena-v01-363621-r0-f0`. Replacing only `solution/predict.py` with [this predictor](controls/float32_probabilities/predict.py) repeats the same probability pair on all 250 rows. Its sum is 0.9999999701976776 in float64. The verifier accepted the values unchanged and [scored](controls/float32_probabilities/result.json) a native error of 0.5 and a reward of 0.537895.
 
-The [previous oracle summary](https://huggingface.co/datasets/joebaumann/tabarena-parity-experiments/blob/f2a3d11cb4c9275d01c8af6142902a60e0e9161a/adapters/tabarena/oracle/result.json) remains available. The 216 parity trial records and aggregate statistics are unchanged.
+The [previous oracle summary](https://huggingface.co/datasets/joebaumann/tabarena-parity-experiments/blob/dacc18332d4f52ed1740f0a87cb6d83bc9f5d295/adapters/tabarena/oracle/result.json) remains available. The 216 parity trial records and aggregate statistics are unchanged.

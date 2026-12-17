@@ -45,4 +45,4 @@ If OpenML's split endpoint is unavailable, pass `--split-cache DIR` with copies 
 
 ## Results
 
-The [published results](results/README.md) include the original trial records for both sides, per-task [oracle](oracle.jpg) outputs and a separate invalid-submission check. The pinned runner commit predates the results directory.
+The [published results](results/README.md) include the original trial records for both sides, per-task [oracle](oracle.jpg) outputs and separate checks for float32 rounding and RMSE overflow. The original runner commit predates the results directory.
